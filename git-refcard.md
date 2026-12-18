@@ -13,5 +13,6 @@ TODO: compléter avec les 2 façons de créer un dépôt localement
 ## Consulter l'état des fichiers
     Okay
 ## Examiner les changements
-
+    Oui 
 ## Créer une nouvelle version
+    Caca
