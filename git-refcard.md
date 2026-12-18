@@ -9,7 +9,7 @@
 TODO: compléter avec les 2 façons de créer un dépôt localement
     mon-projet
 ## Enregistrer les modifications pour la validation
-
+    Ok
 ## Consulter l'état des fichiers
     Okay
 ## Examiner les changements
